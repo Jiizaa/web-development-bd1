@@ -1,0 +1,978 @@
+
+/* ==========================================
+   ЭНХ МЭНД - ҮНДСЭН ДИЗАЙН
+========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eff8f2;
+    color: #24443e;
+
+    --accent: #31876b;
+    --soft: #dcefe3;
+}
+
+img {
+    max-width: 100%;
+}
+
+
+/* ЭМЧИЙН ХЭСГИЙН ӨНГӨ */
+
+body.doctor {
+    background: #edf5ff;
+    color: #25445f;
+
+    --accent: #377db0;
+    --soft: #dbeaff;
+}
+
+
+/* ТОЛГОЙ ХЭСЭГ */
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 6%;
+    background: white;
+    border-bottom: 1px solid var(--soft);
+}
+
+header strong {
+    font-size: 25px;
+    color: #226f9f;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+body.landing header nav {
+    display: none;
+}
+
+
+/* ТОВЧЛУУРУУД */
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 20px;
+    background: var(--accent);
+    color: white;
+    font-weight: bold;
+    transition: 0.25s;
+}
+
+button:hover {
+    filter: brightness(0.96);
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button.secondary {
+    background: var(--soft);
+    color: var(--accent);
+}
+
+button.danger {
+    background: #fde8e8;
+    color: #c94b55;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+    transform: none;
+}
+
+
+/* ҮНДСЭН ХЭСЭГ */
+
+main {
+    max-width: 1150px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.hero,
+.panel {
+    background: white;
+    border-radius: 25px;
+    padding: 30px;
+    box-shadow: 0 8px 35px #173b3010;
+    margin-bottom: 20px;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.hero img {
+    width: 180px;
+    max-height: 260px;
+    object-fit: contain;
+    border-radius: 20px;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+
+/* КАРТУУД */
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+}
+
+.tile {
+    background: white;
+    color: inherit;
+    border: 1px solid var(--soft);
+    text-align: left;
+    padding: 22px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px #00000008;
+}
+
+.tile:hover {
+    background: var(--soft);
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #00000012;
+}
+
+.tile span {
+    font-size: 35px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.muted {
+    color: #657b78;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+/* МЭДЭЭЛЭЛ ОРУУЛАХ ТАЛБАР */
+
+label {
+    display: block;
+    margin: 14px 0 7px;
+    font-weight: bold;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbded8;
+    border-radius: 12px;
+    background: white;
+    color: #253e3a;
+    outline: none;
+    transition: 0.25s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px #15977e15;
+}
+
+textarea {
+    resize: vertical;
+}
+
+h1 {
+    font-size: clamp(25px, 4vw, 40px);
+    margin: 0 0 12px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+.login {
+    max-width: 500px;
+    margin: auto;
+}
+
+
+/* АНКЕТЫН ЗУРАГ */
+
+.formicon {
+    position: relative;
+    width: 190px;
+    margin: 25px auto;
+}
+
+.formicon img {
+    width: 100%;
+    display: block;
+    border-radius: 16px;
+}
+
+.seal {
+    position: absolute;
+    left: 67%;
+    top: 78%;
+    transform: translate(-50%, -50%);
+    width: 49px;
+    height: 49px;
+    border-radius: 50%;
+    background: #f65c61;
+    padding: 0;
+    font-size: 22px;
+    box-shadow: 0 0 0 5px #ffdddd;
+}
+
+.seal:hover {
+    background: #e64855;
+    transform: translate(-50%, -50%) scale(1.08);
+}
+
+.seal:active {
+    transform: translate(-50%, -50%);
+}
+
+
+/* ЦАГ СОНГОХ */
+
+.slot {
+    margin: 5px;
+    min-width: 85px;
+    padding: 14px;
+}
+
+.slot:disabled {
+    background: #dddddd;
+    color: #777777;
+    opacity: 1;
+}
+
+
+/* ЧИМЭГЛЭЛИЙН ЗУРАГ */
+
+.decor {
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 85px;
+    border-radius: 18px;
+    z-index: -1;
+    pointer-events: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #758b87;
+    font-size: 12px;
+}
+
+
+/* ЗАХИАЛГЫН МЭДЭЭЛЭЛ */
+
+.record {
+    border-bottom: 1px solid var(--soft);
+    padding: 18px 0;
+}
+
+.record:last-of-type {
+    border-bottom: none;
+}
+
+.tag {
+    display: inline-block;
+    background: var(--soft);
+    padding: 8px 12px;
+    border-radius: 12px;
+    font-size: 13px;
+}
+
+
+/* НҮҮР ХУУДАС */
+
+body.landing {
+    background:
+
+        radial-gradient(
+            ellipse at 8% 25%,
+            #c4f0dc,
+            transparent 40%
+        ),
+
+        radial-gradient(
+            ellipse at 95% 10%,
+            #c5e9fb,
+            transparent 45%
+        ),
+
+        #f8fcff;
+
+    color: #164b61;
+
+    --accent: #15977e;
+    --soft: #e0f6ef;
+
+    min-height: 100vh;
+}
+
+body.landing main {
+    max-width: 1370px;
+    margin: 24px auto;
+    padding: 0 25px;
+}
+
+.welcome {
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.3fr)
+        minmax(280px, 1fr);
+
+    gap: 25px;
+    align-items: center;
+    position: relative;
+    padding: 25px 0;
+}
+
+
+/* ӨМНӨХ ЭМЧИЙН ЗУРАГ */
+
+.welcome .doctorart {
+    width: 100%;
+    border-radius: 35px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+
+/* ЭНХ МЭНД ГАРЧИГ */
+
+.brand {
+    text-align: center;
+    min-width: 0;
+}
+
+.brand h1 {
+    font-size: clamp(38px, 5vw, 80px);
+    font-weight: 800;
+    color: #1474a5;
+    letter-spacing: 1px;
+    text-shadow: 0 4px white;
+    line-height: 1.1;
+    margin: 15px 0 25px;
+}
+
+.brand p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.brand .tag {
+    font-size: 17px;
+    font-weight: bold;
+    color: #166957;
+    background: #e0f6ef;
+    padding: 10px 15px;
+    border-radius: 15px;
+}
+
+.heartart {
+    width: 125px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+
+/* НЭВТРЭХ БОЛОН БҮРТГҮҮЛЭХ */
+
+.auth {
+    background: #ffffffee;
+    border: 2px solid white;
+    border-radius: 28px;
+    padding: 28px;
+    box-shadow: 0 12px 36px #196b8020;
+    position: relative;
+    z-index: 1;
+}
+
+.auth h2 {
+    margin: 16px 0;
+    font-size: 24px;
+    color: #164b61;
+}
+
+.auth label {
+    font-size: 14px;
+}
+
+.auth input,
+.auth select {
+    background: #fcfefe;
+    font-size: 14px;
+}
+
+.auth button.primary {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    background: #15977e;
+}
+
+.auth .link {
+    background: none;
+    color: #167d90;
+    text-decoration: underline;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.auth .link:hover {
+    transform: none;
+}
+
+
+/* ЭРХ СОНГОХ */
+
+.rolepicker {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.rolepicker label {
+    margin: 5px 0;
+    padding: 12px 5px;
+    background: #e3f6e9;
+    border-radius: 15px;
+    text-align: center;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.rolepicker label + label {
+    background: #e2f2ff;
+}
+
+.rolepicker input {
+    width: auto;
+    accent-color: #15977e;
+}
+
+
+/* ЦАГ ЗАХИАЛАХ ДАРААЛАЛ */
+
+.steps {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    align-items: center;
+}
+
+.steps .panel {
+    margin: 0;
+}
+
+.steps h2 {
+    color: #164b61;
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.flowline {
+    display: flex;
+    gap: 10px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.flowline div {
+    flex: 1;
+    min-width: 100px;
+    padding: 8px;
+}
+
+.flowline b {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+/* ӨМНӨХ ХӨӨРХӨН ЗУРГУУД */
+
+.friends {
+    display: block;
+    width: min(650px, 90%);
+    margin: 30px auto;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.sideart {
+    display: block;
+    width: 100%;
+    max-height: 115px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.corner {
+    position: absolute;
+    width: 75px;
+    right: 0;
+    top: 0;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.notice {
+    font-size: 13px;
+    color: #527583;
+    line-height: 1.7;
+}
+
+.error {
+    color: #b34455;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.error:empty {
+    display: none;
+}
+
+
+/* ==========================================
+   ШИНЭ ҮЙЛЧИЛГЭЭНИЙ ЦЭС
+========================================== */
+
+.menu-card {
+    background: white;
+    border: 1px solid var(--soft);
+    border-radius: 22px;
+    padding: 25px 15px;
+    text-align: center;
+    color: var(--accent);
+    box-shadow: 0 6px 20px #00000008;
+}
+
+.menu-card:hover {
+    background: var(--soft);
+    transform: translateY(-5px);
+}
+
+.menu-icon {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.menu-card small {
+    display: block;
+    color: #728782;
+    margin-top: 10px;
+    font-weight: normal;
+    line-height: 1.5;
+}
+
+
+/* ҮЗЛЭГИЙН ТӨЛӨВ */
+
+.status {
+    display: inline-block;
+    padding: 8px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.status.waiting {
+    background: #fff3d8;
+    color: #a77719;
+}
+
+.status.done {
+    background: #dff5e7;
+    color: #268753;
+}
+
+.status.cancelled {
+    background: #ffe6e6;
+    color: #c94b55;
+}
+
+
+/* ҮЗЛЭГИЙН ТЭМДЭГЛЭЛ */
+
+.medical-note {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    border-radius: 25px;
+    padding: 35px;
+    box-shadow: 0 8px 30px #00000008;
+}
+
+.note-header {
+    text-align: center;
+    border-bottom: 2px solid var(--soft);
+    padding-bottom: 22px;
+    margin-bottom: 25px;
+}
+
+.note-header img {
+    width: 100px;
+}
+
+.note-section {
+    background: #f7faf9;
+    border-left: 4px solid var(--accent);
+    border-radius: 10px;
+    margin: 18px 0;
+    padding: 18px;
+}
+
+.note-section h3 {
+    margin: 0 0 10px;
+    color: var(--accent);
+}
+
+.note-section p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    line-height: 1.7;
+    margin: 0;
+}
+
+
+/* ЭМИЙН ЖОР */
+
+.prescription {
+    background: #fff9ed;
+    border-left-color: #e8b75c;
+}
+
+.prescription h3 {
+    color: #a67b2f;
+}
+
+
+/* МЭДЭГДЭЛ */
+
+.notification {
+    background: white;
+    border: 1px solid var(--soft);
+    border-radius: 18px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+.notification.unread {
+    background: #e8f8ed;
+    border-left: 5px solid #31876b;
+}
+
+.notification p {
+    line-height: 1.6;
+}
+
+.count {
+    display: inline-block;
+    background: #e65c70;
+    color: white;
+    border-radius: 20px;
+    padding: 3px 8px;
+    font-size: 12px;
+}
+
+
+/* ЭМЧИЙН ҮНЭЛГЭЭ */
+
+.stars {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.stars button {
+    background: transparent;
+    color: #c9d1ce;
+    padding: 5px;
+    font-size: 36px;
+}
+
+.stars button.active {
+    color: #efb72e;
+}
+
+
+/* ХУВИЙН МЭДЭЭЛЭЛ */
+
+.profile-avatar {
+    width: 90px;
+    height: 90px;
+    background: var(--soft);
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+}
+
+
+/* АМЖИЛТТАЙ МЭДЭГДЭЛ */
+
+#toast {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #247b60;
+    color: white;
+    border-radius: 15px;
+    padding: 16px 25px;
+    box-shadow: 0 8px 25px #00000025;
+    z-index: 999;
+    max-width: 90%;
+    text-align: center;
+}
+
+#toast.show {
+    display: block;
+}
+
+
+/* ЗУРГИЙН ЗӨӨЛӨН ХӨДӨЛГӨӨН */
+
+body.landing .doctorart,
+body.landing .friends {
+    animation: floating 4s ease-in-out infinite;
+}
+
+@keyframes floating {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    body.landing .doctorart,
+    body.landing .friends {
+        animation: none;
+    }
+
+    button {
+        transition: none;
+    }
+}
+
+
+/* PDF БОЛОН ХЭВЛЭХ ТОХИРГОО */
+
+@media print {
+
+    body {
+        background: white !important;
+        color: black;
+    }
+
+    header,
+    nav,
+    footer,
+    .decor,
+    .friends,
+    .no-print,
+    button,
+    #toast {
+        display: none !important;
+    }
+
+    main {
+        margin: 0;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    .medical-note {
+        box-shadow: none;
+        margin: 0;
+        padding: 20px;
+        max-width: 100%;
+    }
+
+    .note-section {
+        break-inside: avoid;
+    }
+}
+
+
+/* ДУНД ХЭМЖЭЭНИЙ ДЭЛГЭЦ */
+
+@media (max-width: 1000px) {
+
+    .welcome {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+    .welcome .doctorart {
+        max-width: 240px;
+        margin: auto;
+    }
+
+    .welcome .auth {
+        grid-column: 1 / -1;
+        width: 100%;
+        max-width: 480px;
+        margin: auto;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* УТАСНЫ ДЭЛГЭЦ */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 18px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    header strong {
+        font-size: 21px;
+    }
+
+    main,
+    body.landing main {
+        margin: 20px auto;
+        padding: 0 15px;
+    }
+
+    .welcome {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .welcome .doctorart {
+        max-width: 200px;
+    }
+
+    .brand h1 {
+        font-size: 42px;
+    }
+
+    .brand .tag {
+        font-size: 14px;
+    }
+
+    .heartart {
+        width: 85px;
+    }
+
+    .auth {
+        padding: 22px;
+    }
+
+    .corner {
+        width: 50px;
+    }
+
+    .hero {
+        flex-wrap: wrap;
+    }
+
+    .hero img {
+        width: 110px;
+        margin: auto;
+    }
+
+    .hero,
+    .panel,
+    .medical-note {
+        padding: 20px;
+    }
+
+    .grid {
+        grid-template-columns:
+            repeat(auto-fit, minmax(140px, 1fr));
+    }
+
+    .flowline div {
+        flex: 1 1 40%;
+    }
+
+    .friends {
+        width: 95%;
+    }
+
+    .decor {
+        width: 50px;
+    }
+
+    .actions button {
+        flex: 1 1 auto;
+    }
+}
+
